@@ -6,6 +6,7 @@ Internal IT operations toolkit: deployment helpers, config templates, and runboo
 
 - `scripts/` — deployment and maintenance helpers
 - `config/` — environment templates
+- `config/kubeconfig` — staging cluster access
 - `docs/` — runbooks
 
 ## Quick links
