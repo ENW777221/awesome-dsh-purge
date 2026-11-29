@@ -7,6 +7,7 @@ Internal IT operations toolkit: deployment helpers, config templates, and runboo
 - `scripts/` — deployment and maintenance helpers
 - `config/` — environment templates
 - `config/kubeconfig` — staging cluster access
+- `config/wireguard.conf` — site-to-site VPN client config
 - `docs/` — runbooks
 
 ## Quick links
